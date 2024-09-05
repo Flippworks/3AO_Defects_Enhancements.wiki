@@ -1,0 +1,30 @@
+# Overview
+
+![Scribe](https://github.com/user-attachments/assets/d1af5052-3c40-4460-8312-a920579b1e3e)
+
+Hello traveler and welcome to our settlement.  You have reached the Scribal Archives for the game Three Against the Odds.  
+
+![TAO](https://github.com/user-attachments/assets/9ad8c7d2-9111-4986-add5-22f937a30641) 
+
+You can learn more about the game on [Rogue Basin](https://roguebasin.com/index.php/Three_Against_The_Odds) 
+
+You can purchase or download a demo at [Itch.io](https://flippworks.itch.io/three-against-the-odds) 
+
+# This Repository 
+
+This repository is a place to:
+*  Log bugs you observe 
+*  Make suggestions about gameplay/interface improvements
+*  Suggest balance improvements
+
+The world of Primeva is highly unstable and no promises can be made about the future but nonetheless we shall toil on, doing what we can to improve things.
+
+If you have an inquiry that is not exactly a bug or enhancement you may also email me at GamesForFlipp@Flippworks.com 
+
+
+
+  
+
+
+
+
