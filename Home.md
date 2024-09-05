@@ -13,7 +13,7 @@ You can purchase or download a demo at [Itch.io](https://flippworks.itch.io/thre
 # This Repository 
 
 This repository is a place to:
-*  Log bugs you observe 
+*  [Log bugs](https://github.com/Flippworks/3AO_Defects_Enhancements/issues/new) you observe throughout your journeys 
 *  Make suggestions about gameplay/interface improvements
 *  Suggest balance improvements
 
