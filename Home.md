@@ -19,7 +19,7 @@ This repository is a place to:
 *  Make suggestions about gameplay/interface improvements
 *  Suggest balance improvements
 
-The world of Primeva is highly unstable and no promises can be made about the future but nonetheless we shall toil on, doing what we can to improve things.
+The world of Primeva is highly unstable and constantly under the threat of destruction.  Thus, few promises can be made about the future yet nonetheless we shall toil on, doing what we can to improve things.
 
 If you have an inquiry that is not exactly a bug or enhancement you may also email me at GamesForFlipp@Flippworks.com 
 
